@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.vercel/
+.env*.local
+dev-server.log
+dev-server.err.log
